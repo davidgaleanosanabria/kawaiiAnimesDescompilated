@@ -5,6 +5,7 @@ Ingeniería inversa y análisis de **Kawaii Animes** (APK Android 2.1.4 y app de
 ## Empieza por aquí
 
 - **[INFORME.md](INFORME.md)** — informe completo: servidores y endpoints encontrados, protocolo real de `/api/sync`, criptografía del catálogo (`kce1` / `kp2:`), estado verificado en vivo y plan de port a webOS.
+- **[GUIA_WEBOS.md](GUIA_WEBOS.md)** — guía rápida de desarrollo para LG webOS: estructura de apps, CLI (`ares-*`), recursos y guías de video/DRM, y flujo para probar en la TV.
 
 ## Resumen rápido
 
