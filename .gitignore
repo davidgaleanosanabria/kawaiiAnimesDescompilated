@@ -1,0 +1,12 @@
+# Instaladores y binarios grandes (el MSI se publica como asset en Releases)
+Kawaii.Animes-1.0.4.msi
+Kawaii Animes.exe
+app/
+runtime/
+
+# Herramientas descargables (jadx, JRE, CFR) y extracción del MSI (duplicada)
+_analysis/tools/
+_analysis/msi_extract/
+
+# Descompilación parcial/duplicada (se conserva la completa en jadx_composeApp_full)
+_analysis/msi/jadx_composeApp/

@@ -1,0 +1,118 @@
+package com.darkdeveloper.kawaiianimes.ui.anime.episodes;
+
+import androidx.compose.runtime.internal.StabilityInferred;
+import kotlin.Metadata;
+import kotlin.jvm.JvmField;
+
+/* JADX INFO: compiled from: EpisodeTile.kt */
+/* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/ui/anime/episodes/EpisodeTileState.class */
+@StabilityInferred(parameters = 1)
+@Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u0007\n\u0002\b\u0012\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0081\b\u0018\u00002\u00020\u0001B9\u0012\b\b\u0002\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0005\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0007\u0012\b\b\u0002\u0010\b\u001a\u00020\u0003¢\u0006\u0004\b\t\u0010\nJ\t\u0010\u0011\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0012\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0013\u001a\u00020\u0003HÆ\u0003J\t\u0010\u0014\u001a\u00020\u0007HÆ\u0003J\t\u0010\u0015\u001a\u00020\u0003HÆ\u0003J;\u0010\u0016\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00032\b\b\u0002\u0010\u0005\u001a\u00020\u00032\b\b\u0002\u0010\u0006\u001a\u00020\u00072\b\b\u0002\u0010\b\u001a\u00020\u0003HÆ\u0001J\u0014\u0010\u0017\u001a\u00020\u00032\b\u0010\u0018\u001a\u0004\u0018\u00010\u0001HÖ\u0083\u0004J\n\u0010\u0019\u001a\u00020\u001aHÖ\u0081\u0004J\n\u0010\u001b\u001a\u00020\u001cHÖ\u0081\u0004R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u000b\u0010\fR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\r\u0010\fR\u0011\u0010\u0005\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0005\u0010\fR\u0011\u0010\u0006\u001a\u00020\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0011\u0010\b\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\fÊ\u0001\f\b\u001e\u0012\b\b\u001f\u0012\u0004\b\u0003\u0010\u0002¨\u0006\u001d"}, d2 = {"Lcom/darkdeveloper/kawaiianimes/ui/anime/episodes/EpisodeTileState;", "", "viewed", "", "resume", "isNew", "progress", "", "selected", "<init>", "(ZZZFZ)V", "getViewed", "()Z", "getResume", "getProgress", "()F", "getSelected", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", "hashCode", "", "toString", "", "KawaiiAnimesKMP:composeApp", "Landroidx/compose/runtime/internal/StabilityInferred;", "parameters"})
+public final /* data */ class EpisodeTileState {
+    private final boolean viewed;
+    private final boolean resume;
+    private final boolean isNew;
+    private final float progress;
+    private final boolean selected;
+
+    @JvmField
+    public static final int $stable = 0;
+
+    private boolean component1() {
+        return this.viewed;
+    }
+
+    private boolean component2() {
+        return this.resume;
+    }
+
+    private boolean component3() {
+        return this.isNew;
+    }
+
+    private float component4() {
+        return this.progress;
+    }
+
+    private boolean component5() {
+        return this.selected;
+    }
+
+    private static EpisodeTileState copy(boolean viewed, boolean resume, boolean isNew, float progress, boolean selected) {
+        return new EpisodeTileState(viewed, resume, isNew, progress, selected);
+    }
+
+    public final String toString() {
+        return "EpisodeTileState(viewed=" + this.viewed + ", resume=" + this.resume + ", isNew=" + this.isNew + ", progress=" + this.progress + ", selected=" + this.selected + ")";
+    }
+
+    public final int hashCode() {
+        return (((((((Boolean.hashCode(this.viewed) * 31) + Boolean.hashCode(this.resume)) * 31) + Boolean.hashCode(this.isNew)) * 31) + Float.hashCode(this.progress)) * 31) + Boolean.hashCode(this.selected);
+    }
+
+    public final boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof EpisodeTileState)) {
+            return false;
+        }
+        EpisodeTileState episodeTileState = (EpisodeTileState) other;
+        return this.viewed == episodeTileState.viewed && this.resume == episodeTileState.resume && this.isNew == episodeTileState.isNew && Float.compare(this.progress, episodeTileState.progress) == 0 && this.selected == episodeTileState.selected;
+    }
+
+    public EpisodeTileState() {
+        this(false, false, false, 0.0f, false, 31);
+    }
+
+    public EpisodeTileState(boolean viewed, boolean resume, boolean isNew, float progress, boolean selected) {
+        this.viewed = viewed;
+        this.resume = resume;
+        this.isNew = isNew;
+        this.progress = progress;
+        this.selected = selected;
+    }
+
+    private /* synthetic */ EpisodeTileState(boolean z, boolean z2, boolean z3, float f, boolean z4, int i) {
+        this(false, false, false, 0.0f, false);
+    }
+
+    public final boolean getViewed() {
+        return this.viewed;
+    }
+
+    private boolean getResume() {
+        return this.resume;
+    }
+
+    public final boolean isNew() {
+        return this.isNew;
+    }
+
+    public final float getProgress() {
+        return this.progress;
+    }
+
+    public final boolean getSelected() {
+        return this.selected;
+    }
+
+    private static /* synthetic */ EpisodeTileState copy$default$29b81534(EpisodeTileState episodeTileState, boolean z, boolean z2, boolean z3, float f, boolean z4, int i) {
+        if ((i & 1) != 0) {
+            z = episodeTileState.viewed;
+        }
+        if ((i & 2) != 0) {
+            z2 = episodeTileState.resume;
+        }
+        if ((i & 4) != 0) {
+            z3 = episodeTileState.isNew;
+        }
+        if ((i & 8) != 0) {
+            f = episodeTileState.progress;
+        }
+        if ((i & 16) != 0) {
+            z4 = episodeTileState.selected;
+        }
+        return new EpisodeTileState(z, z2, z3, f, z4);
+    }
+}

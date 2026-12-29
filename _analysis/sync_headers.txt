@@ -1,0 +1,23 @@
+HTTP/1.1 200 OK
+Date: Tue, 29 Dec 2026 04:26:11 GMT
+Content-Type: application/json; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+x-kawaii-catalog-key: decoy-9b4e8c2e
+x-kawaii-catalog-mac: yYXs_B-sA3LWQkK5nN_b7LxBgycL9dXUncZ0TVG3n5M
+Cache-Control: no-store, private
+x-ratelimit-limit: 600
+x-ratelimit-remaining: 597
+x-request-id: 866bf2c04544ff32a636219ecb778213
+access-control-allow-origin: *
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=DtrHhjPS5fYpdo%2F70OcvEWEsmXiI8swCUfuYeCVVpwkFmpye6jB3Vri7x5CijBjiCJgf4FfsJwXakTUCKlDX5b4%2BCajUHmUga%2FbtOiow9WPff%2BnaEH%2FuxhgCjnVBEUmmfoN8y87tXfui"}]}
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a7160b8b796ca170-GRU
+alt-svc: h3=":443"; ma=86400
+

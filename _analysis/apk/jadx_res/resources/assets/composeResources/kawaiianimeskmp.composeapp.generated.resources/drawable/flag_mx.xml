@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="16dp"
+    android:viewportWidth="900"
+    android:viewportHeight="600">
+  <!-- Franja Verde -->
+  <path android:fillColor="#006847" android:pathData="M0,0h300v600h-300z"/>
+  <!-- Franja Blanca -->
+  <path android:fillColor="#FFFFFF" android:pathData="M300,0h300v600h-300z"/>
+  <!-- Franja Roja -->
+  <path android:fillColor="#ce1126" android:pathData="M600,0h300v600h-300z"/>
+
+  <!-- 🇲🇽 Escudo Nacional de México (Centro: X=450, Y=300) 🇲🇽 -->
+  <!-- Nopal / Cactus Base (Verde Bosque) -->
+  <path android:fillColor="#004d33" android:pathData="M420,380 a30,15 0 1,0 60,0 Z"/>
+  <!-- Cuerpo del Águila (Marrón Imperial) -->
+  <path android:fillColor="#6b3e11" android:pathData="M430,340 c0,-15 10,-25 20,-25 s20,10 20,25 c0,20 -10,35 -20,35 s-20,-15 -20,-35 Z"/>
+  <!-- Ala Izquierda del Águila -->
+  <path android:fillColor="#6b3e11" android:pathData="M410,320 c15,0 25,10 25,25 c0,0 -10,15 -25,15 s-20,-15 -20,-25 s10,-15 20,-15 Z"/>
+  <!-- Ala Derecha del Águila -->
+  <path android:fillColor="#6b3e11" android:pathData="M490,320 c-15,0 -25,10 -25,25 c0,0 10,15 25,15 s20,-15 20,-25 s-10,-15 -20,-15 Z"/>
+  <!-- Cabeza del Águila -->
+  <path android:fillColor="#6b3e11" android:pathData="M440,295 c0,-10 5,-15 10,-15 s10,5 10,15 Z"/>
+  <!-- Pico de Oro del Águila -->
+  <path android:fillColor="#FFD700" android:pathData="M460,288 l12,6 l-12,6 Z"/>
+  <!-- Serpiente de Cascabel (Verde Claro) -->
+  <path android:fillColor="#387a07" android:pathData="M455,295 q15,-10 25,5 q10,15 -5,20 Z"/>
+</vector>

@@ -1,0 +1,148 @@
+package com.darkdeveloper.kawaiianimes.data.session;
+
+import androidx.compose.runtime.internal.StabilityInferred;
+import com.darkdeveloper.kawaiianimes.domain.model.User;
+import kotlin.Metadata;
+import kotlin.jvm.JvmField;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: SessionManager.kt */
+/* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/session/SessionState.class */
+@Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\bv\u0018\u00002\u00020\u0001:\u0003\u0002\u0003\u0004\u0082\u0001\u0003\u0005\u0006\u0007¨\u0006\bÀ\u0006\u0003"}, d2 = {"Lcom/darkdeveloper/kawaiianimes/data/session/SessionState;", "", "Loading", "LoggedIn", "LoggedOut", "Lcom/darkdeveloper/kawaiianimes/data/session/SessionState$Loading;", "Lcom/darkdeveloper/kawaiianimes/data/session/SessionState$LoggedIn;", "Lcom/darkdeveloper/kawaiianimes/data/session/SessionState$LoggedOut;", "KawaiiAnimesKMP:composeApp"})
+public interface SessionState {
+
+    /* JADX INFO: compiled from: SessionManager.kt */
+    /* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/session/SessionState$Loading.class */
+    @StabilityInferred(parameters = 1)
+    @Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\bÇ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0014\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0083\u0004J\n\u0010\b\u001a\u00020\tHÖ\u0081\u0004J\n\u0010\n\u001a\u00020\u000bHÖ\u0081\u0004Ê\u0001\f\b\r\u0012\b\b\u000e\u0012\u0004\b\u0003\u0010\u0002¨\u0006\f"}, d2 = {"Lcom/darkdeveloper/kawaiianimes/data/session/SessionState$Loading;", "Lcom/darkdeveloper/kawaiianimes/data/session/SessionState;", "<init>", "()V", "equals", "", "other", "", "hashCode", "", "toString", "", "KawaiiAnimesKMP:composeApp", "Landroidx/compose/runtime/internal/StabilityInferred;", "parameters"})
+    public static final /* data */ class Loading implements SessionState {
+        public static final Loading INSTANCE = new Loading();
+
+        @JvmField
+        private static int $stable;
+
+        public final String toString() {
+            return "Loading";
+        }
+
+        public final int hashCode() {
+            return 796257149;
+        }
+
+        public final boolean equals(Object other) {
+            if (this == other) {
+                return true;
+            }
+            if (!(other instanceof Loading)) {
+                return false;
+            }
+            return true;
+        }
+
+        private Loading() {
+        }
+    }
+
+    /* JADX INFO: compiled from: SessionManager.kt */
+    /* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/session/SessionState$LoggedIn.class */
+    @StabilityInferred(parameters = 0)
+    @Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u00002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\n\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\b\u0087\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\f\u001a\u00020\u0003HÆ\u0003J\t\u0010\r\u001a\u00020\u0005HÆ\u0003J\u001d\u0010\u000e\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0005HÆ\u0001J\u0014\u0010\u000f\u001a\u00020\u00102\b\u0010\u0011\u001a\u0004\u0018\u00010\u0012HÖ\u0083\u0004J\n\u0010\u0013\u001a\u00020\u0014HÖ\u0081\u0004J\n\u0010\u0015\u001a\u00020\u0005HÖ\u0081\u0004R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\tR\u0011\u0010\u0004\u001a\u00020\u0005¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bÊ\u0001\f\b\u0017\u0012\b\b\u0018\u0012\u0004\b\u0003\u0010\u0000¨\u0006\u0016"}, d2 = {"Lcom/darkdeveloper/kawaiianimes/data/session/SessionState$LoggedIn;", "Lcom/darkdeveloper/kawaiianimes/data/session/SessionState;", "user", "Lcom/darkdeveloper/kawaiianimes/domain/model/User;", "token", "", "<init>", "(Lcom/darkdeveloper/kawaiianimes/domain/model/User;Ljava/lang/String;)V", "getUser", "()Lcom/darkdeveloper/kawaiianimes/domain/model/User;", "getToken", "()Ljava/lang/String;", "component1", "component2", "copy", "equals", "", "other", "", "hashCode", "", "toString", "KawaiiAnimesKMP:composeApp", "Landroidx/compose/runtime/internal/StabilityInferred;", "parameters"})
+    public static final /* data */ class LoggedIn implements SessionState {
+        private final User user;
+        private final String token;
+
+        @JvmField
+        private static int $stable;
+
+        private User component1() {
+            return this.user;
+        }
+
+        private String component2() {
+            return this.token;
+        }
+
+        private static LoggedIn copy(User user, String token) {
+            Intrinsics.checkNotNullParameter(user, "user");
+            Intrinsics.checkNotNullParameter(token, "token");
+            return new LoggedIn(user, token);
+        }
+
+        public final String toString() {
+            return "LoggedIn(user=" + this.user + ", token=" + this.token + ")";
+        }
+
+        public final int hashCode() {
+            return (this.user.hashCode() * 31) + this.token.hashCode();
+        }
+
+        public final boolean equals(Object other) {
+            if (this == other) {
+                return true;
+            }
+            if (!(other instanceof LoggedIn)) {
+                return false;
+            }
+            LoggedIn loggedIn = (LoggedIn) other;
+            return Intrinsics.areEqual(this.user, loggedIn.user) && Intrinsics.areEqual(this.token, loggedIn.token);
+        }
+
+        static {
+            int i = User.$stable;
+        }
+
+        public LoggedIn(User user, String token) {
+            Intrinsics.checkNotNullParameter(user, "user");
+            Intrinsics.checkNotNullParameter(token, "token");
+            this.user = user;
+            this.token = token;
+        }
+
+        public final User getUser() {
+            return this.user;
+        }
+
+        public final String getToken() {
+            return this.token;
+        }
+
+        public static /* synthetic */ LoggedIn copy$default$50c1ca40(LoggedIn loggedIn, User user, String str, int i) {
+            String str2 = loggedIn.token;
+            Intrinsics.checkNotNullParameter(user, "user");
+            Intrinsics.checkNotNullParameter(str2, "token");
+            return new LoggedIn(user, str2);
+        }
+    }
+
+    /* JADX INFO: compiled from: SessionManager.kt */
+    /* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/session/SessionState$LoggedOut.class */
+    @StabilityInferred(parameters = 1)
+    @Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\bÇ\n\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0014\u0010\u0004\u001a\u00020\u00052\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007HÖ\u0083\u0004J\n\u0010\b\u001a\u00020\tHÖ\u0081\u0004J\n\u0010\n\u001a\u00020\u000bHÖ\u0081\u0004Ê\u0001\f\b\r\u0012\b\b\u000e\u0012\u0004\b\u0003\u0010\u0002¨\u0006\f"}, d2 = {"Lcom/darkdeveloper/kawaiianimes/data/session/SessionState$LoggedOut;", "Lcom/darkdeveloper/kawaiianimes/data/session/SessionState;", "<init>", "()V", "equals", "", "other", "", "hashCode", "", "toString", "", "KawaiiAnimesKMP:composeApp", "Landroidx/compose/runtime/internal/StabilityInferred;", "parameters"})
+    public static final /* data */ class LoggedOut implements SessionState {
+        public static final LoggedOut INSTANCE = new LoggedOut();
+
+        @JvmField
+        private static int $stable;
+
+        public final String toString() {
+            return "LoggedOut";
+        }
+
+        public final int hashCode() {
+            return 1810872429;
+        }
+
+        public final boolean equals(Object other) {
+            if (this == other) {
+                return true;
+            }
+            if (!(other instanceof LoggedOut)) {
+                return false;
+            }
+            return true;
+        }
+
+        private LoggedOut() {
+        }
+    }
+}

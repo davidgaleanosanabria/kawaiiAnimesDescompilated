@@ -1,0 +1,25 @@
+package com.darkdeveloper.kawaiianimes.ui.downloads;
+
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.CallableReference;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* JADX INFO: compiled from: DownloadsScreen.kt */
+/* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/ui/downloads/DownloadsScreenKt$SharedDownloadsScreen$1$1$2$5$1.class */
+@Metadata(mv = {2, 4, 0}, k = 3, xi = 1328)
+final /* synthetic */ class DownloadsScreenKt$SharedDownloadsScreen$1$1$2$5$1 extends FunctionReferenceImpl implements Function1<Integer, Unit> {
+    DownloadsScreenKt$SharedDownloadsScreen$1$1$2$5$1(DownloadsViewModel downloadsViewModel) {
+        super(1, downloadsViewModel, DownloadsViewModel.class, "toggleAnimeGroup", "toggleAnimeGroup(I)V", 0);
+    }
+
+    private void invoke(int p0) {
+        ((DownloadsViewModel) ((CallableReference) this).receiver).toggleAnimeGroup(p0);
+    }
+
+    public final /* bridge */ /* synthetic */ Object invoke(Object p1) {
+        ((DownloadsViewModel) ((CallableReference) this).receiver).toggleAnimeGroup(((Number) p1).intValue());
+        return Unit.INSTANCE;
+    }
+}

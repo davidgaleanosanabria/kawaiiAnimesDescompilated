@@ -1,0 +1,2466 @@
+Summary for C:\Users\Thiari\Downloads\lgtvKawaiiAnimes\_analysis\msi_extract\LocalApp\Kawaii Animes\app\composeApp-desktop.jar
+Decompiled with CFR 0.152
+
+
+com.darkdeveloper.kawaiianimes.AppKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.ads.ChristmasGiftGate
+----------------------------
+
+refresh(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.ads.EpisodeAdGateManager
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cache.CacheSettingsObserver
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.CastHlsVariants
+----------------------------
+
+parse(java.util.List<java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+select(java.util.List<com.darkdeveloper.kawaiianimes.data.cast.CastHlsVariants$Variant> long )
+  Unable to fully structure code
+  Could not resolve type clashes
+select$default$249f0c74(com.darkdeveloper.kawaiianimes.data.cast.CastHlsVariants java.util.List long int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.cast.ChromecastClient
+----------------------------
+
+connect(java.lang.String int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+launch(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+load(java.lang.String java.lang.String java.lang.String long long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+awaitLoad(kotlinx.coroutines.CompletableDeferred<java.lang.String> kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+stopAndClose(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+awaitOrLost(kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super T>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super T> )
+  Unable to fully structure code
+readLoop(java.net.Socket )
+  Unable to fully structure code
+readMedia(kotlinx.serialization.json.JsonObject )
+  Unable to fully structure code
+  Could not resolve type clashes
+access$readLoop(com.darkdeveloper.kawaiianimes.data.cast.ChromecastClient java.net.Socket )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.DesktopCastManager
+----------------------------
+
+probeDevice(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.cast.DesktopCastManager$DlnaDevice> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[SWITCH], 8[CASE]], but top level block is 1[TRYBLOCK]
+castToDlna(com.darkdeveloper.kawaiianimes.data.cast.DesktopCastManager$DlnaDevice java.lang.String java.lang.String long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+castToChromecast(com.darkdeveloper.kawaiianimes.data.cast.ChromecastEndpoint java.lang.String java.lang.String long long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [5[SWITCH], 7[CASE]], but top level block is 1[TRYBLOCK]
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.DlnaDescriptionProbe
+----------------------------
+
+inspect$176a1fff(java.lang.String com.darkdeveloper.kawaiianimes.data.cast.DesktopCastManager$probeDevice$1 )
+  Ignored method signature, as it can't be verified against descriptor
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.DlnaDiscoveryScanner
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.DlnaVolumeSender
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer
+----------------------------
+
+prefetchM3u8(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+serve(io.ktor.server.application.ApplicationCall boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [23[CASE], 19[SWITCH]], but top level block is 4[TRYBLOCK]
+fetch(com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Stream java.lang.String com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Kind kotlin.coroutines.Continuation<? super byte[]> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+fetchUpstream(com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Stream java.lang.String com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Kind kotlin.coroutines.Continuation<? super byte[]> )
+  Unable to fully structure code
+readLocalResource(java.lang.String com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Kind )
+  Unable to fully structure code
+  Could not resolve type clashes
+playlist(com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Stream java.lang.String int kotlin.coroutines.Continuation<? super byte[]> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+mime(java.lang.String com.darkdeveloper.kawaiianimes.data.cast.HlsProxyServer$Kind )
+  Unable to fully structure code
+respondBytes(io.ktor.server.application.ApplicationCall byte[] io.ktor.http.ContentType boolean long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.cast.MdnsCastDiscovery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.cast.SsdpDiscovery
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.download.HlsDownloader
+----------------------------
+
+download(java.lang.String java.lang.String java.util.Map<java.lang.String, java.lang.String> kotlin.jvm.functions.Function3<? super java.lang.Integer, ? super java.lang.Integer, ? super java.lang.Long, kotlin.Unit> kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.download.HlsDownloader$DownloadResult> )
+  Unable to fully structure code
+resolveMediaPlaylist(java.lang.String java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+parseMediaPlaylist(java.lang.String java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.download.HlsDownloader$HlsMediaPlaylist> )
+  Unable to fully structure code
+downloadSegment(java.lang.String java.io.File java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+downloadSegmentSafely(java.lang.String java.io.File java.util.Map<java.lang.String, java.lang.String> kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+fetchPlaylist(java.lang.String java.util.Map<java.lang.String, java.lang.String> com.darkdeveloper.kawaiianimes.data.network.StreamingResourceKind kotlin.coroutines.Continuation<? super java.lang.String> )
+  Could not resolve type clashes
+  Unable to fully structure code
+countDownloadedSegments(java.lang.String )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.local.CompactCatalogLink
+----------------------------
+
+encode(java.lang.String byte[] java.lang.String )
+  Unable to fully structure code
+encode$default$f079792(com.darkdeveloper.kawaiianimes.data.local.CompactCatalogLink java.lang.String byte[] java.lang.String int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.local.DriverFactory_desktopKt
+----------------------------
+
+validatePrepopulatedDatabase(java.io.File boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+createDesktopDriverAt(java.io.File co.touchlab.kermit.Logger )
+  Unable to fully structure code
+  Could not resolve type clashes
+createDriverLocked$lambda$2(int app.cash.sqldelight.driver.jdbc.sqlite.JdbcSqliteDriver app.cash.sqldelight.TransactionWithoutReturn )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.network.DesktopNetworkMonitor
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.notifications.NotificationInbox
+----------------------------
+
+editDetails(kotlin.jvm.functions.Function1<? super androidx.datastore.preferences.core.MutablePreferences, kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.remote.api.ApiErrorPolicyKt
+----------------------------
+
+sanitizeApiErrorMessage(java.lang.String int )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.remote.api.KawaiiApiService
+----------------------------
+
+christmasGift(kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.ads.ChristmasGiftResponse> )
+  Unable to fully structure code
+sync(int java.lang.String java.lang.String int int java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.SyncResponseDto> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Could not resolve type clashes
+  Unable to fully structure code
+verifiedCatalogBody(kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super io.ktor.client.statement.HttpResponse>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.SyncResponseDto> )
+  Unable to fully structure code
+setViewsAnime(int int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+login(java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.AuthResponseDto> )
+  Unable to fully structure code
+  Could not resolve type clashes
+register(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.AuthResponseDto> )
+  Unable to fully structure code
+requestPasswordCode(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+restorePassword(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+logout(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getUserData(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.UserDto> )
+  Unable to fully structure code
+  Could not resolve type clashes
+renewPremiumEntitlement(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.PremiumEntitlementResponseDto> )
+  Unable to fully structure code
+revokePremiumDevice(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.ApiPremiumSessionDto> )
+  Unable to fully structure code
+getPremiumSession(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.ApiPremiumSessionDto> )
+  Unable to fully structure code
+updateAppearance(java.lang.String com.darkdeveloper.kawaiianimes.domain.model.ProfileAppearance kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.UserDto> )
+  Unable to fully structure code
+  Could not resolve type clashes
+activatePremiumSession(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.ApiPremiumSessionDto> )
+  Unable to fully structure code
+updateProfile(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.UserDto> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getAllLists(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.UserDataDto> )
+  Unable to fully structure code
+  Could not resolve type clashes
+syncLists(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.SyncListsDeltaDto> )
+  Unable to fully structure code
+  Could not resolve type clashes
+restoreFromApp(java.lang.String com.darkdeveloper.kawaiianimes.data.remote.dto.ReverseSyncPayload kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+addToList(java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+removeFromList(java.lang.String java.lang.String int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateProgress(java.lang.String int int int long long boolean java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.WatchProgress> )
+  Unable to fully structure code
+  Could not resolve type clashes
+deleteAnimeProgress(java.lang.String int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getPointsStatus(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.PointsResponseDto> )
+  Unable to fully structure code
+earnPoint(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.PointsResponseDto> )
+  Unable to fully structure code
+spendPoint(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.PointsResponseDto> )
+  Unable to fully structure code
+decodeDocument(io.ktor.client.statement.HttpResponse kotlinx.serialization.KSerializer<T> kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.remote.dto.ApiDocument<T>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.remote.dns.DohResolver
+----------------------------
+
+resolve(java.lang.String io.ktor.client.HttpClient kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+resolveWithProvider(io.ktor.client.HttpClient java.lang.String java.lang.String kotlin.coroutines.Continuation<? super java.util.List<java.lang.String>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.repository.AnimeRepositoryImpl
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.repository.AppSettingsRepositoryImpl
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+updateAutoPlay(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateCountdown(boolean java.lang.Integer kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateBrightnessGesture(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateVolumeGesture(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updatePreferredServer(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updatePreferredLanguage(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getPreferredLanguageForAnime(int kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+setPreferredLanguageForAnime(int java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateTotalCacheSize(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateDoH(boolean java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateChristmasEffects(boolean java.lang.Boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateShowBibleVerses(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getSeenChristmasGreetingKey(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+setSeenChristmasGreetingKey(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+hasSeenChristmasGiftNotice(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+markChristmasGiftNoticeSeen(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateAdsEnabled(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updatePersonalizedAds(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateEpisodeAdFrequency(com.darkdeveloper.kawaiianimes.domain.model.EpisodeAdFrequency kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+toggleShowAdNext(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+setShowAdNext(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getLastListsSyncTimestamp(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+setLastListsSyncTimestamp(long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getLastProgressSyncTimestamp(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+setLastProgressSyncTimestamp(long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+hasUploadedLocalProgress(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setUploadedLocalProgress(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getAccountChangesCursor(int kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+setAccountChangesCursor(int java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+clearAccountChangesCursor(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getPendingWatchProgress(int kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+setPendingWatchProgress(int java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+isFirstLaunch(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setFirstLaunchDone(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+hasCompletedInitialSync(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setInitialSyncDone(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+hasCompletedReverseSync(int kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+setCompletedReverseSync(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+resetReverseSync(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl
+----------------------------
+
+emit(com.darkdeveloper.kawaiianimes.data.remote.api.SessionRejections$Rejection kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+login-0E7RQCE(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+replacePremiumDevices-BWLJW6A(java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+loginInternal-BWLJW6A(java.lang.String java.lang.String java.util.List<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+register-BWLJW6A(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+logout-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getUserData-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+updateLocalUser(com.darkdeveloper.kawaiianimes.domain.model.User kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+updateAppearance-gIAlu-s(com.darkdeveloper.kawaiianimes.domain.model.ProfileAppearance kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [23[CASE], 16[SWITCH]], but top level block is 7[TRYBLOCK]
+updateProfile-hUnOzRk(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+requestPasswordCode-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+restorePassword-BWLJW6A(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+getPointsStatus-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.PointsStatus>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+earnPoint-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.PointsStatus>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+spendPoint-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getToken$72b156b5(kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+renewPremiumEntitlement-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+renewPremiumForSession-gIAlu-s(com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+renewPremiumIfNeeded-gIAlu-s(com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+toPremiumDeviceConflict(com.darkdeveloper.kawaiianimes.data.remote.api.ApiException )
+  Unable to fully structure code
+  Could not resolve type clashes
+resolvePremiumDeviceConflict-0E7RQCE(com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus java.util.Set<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+revokeOtherDevice(com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus> )
+  Unable to fully structure code
+updatePremiumDeviceConflict(com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+revokePremiumDevice-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getPremiumSession-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+activatePremiumSession-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+attemptLegacyMigration(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+requireToken(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+captureSession(kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+checkSession(com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+mapAndSavePointsStatus(com.darkdeveloper.kawaiianimes.data.remote.dto.PointsResponseDto com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.PointsStatus> )
+  Unable to fully structure code
+currentUserWithBalance(int kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.User> )
+  Unable to fully structure code
+saveAuth(java.lang.String com.darkdeveloper.kawaiianimes.domain.model.User java.lang.String com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+saveUser(com.darkdeveloper.kawaiianimes.domain.model.User com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot java.lang.String boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[CASE], 5[SWITCH]], but top level block is 1[TRYBLOCK]
+getAdTimestamps(kotlin.coroutines.Continuation<? super java.util.List<java.lang.Long>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+saveAdTimestamps(java.util.List<java.lang.Long> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getServerCooldownUntil(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+saveServerCooldownUntil(long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+clearAuth(com.darkdeveloper.kawaiianimes.data.repository.AuthRepositoryImpl$SessionSnapshot kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+ensureTokenLoaded(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+restoreLocalFrame(com.darkdeveloper.kawaiianimes.domain.model.User kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.User> )
+  Unable to fully structure code
+ensurePremiumEntitlementLoaded(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+savePremiumEntitlement(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(kotlin.Pair<java.lang.Integer, java.lang.Boolean> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+startDownload-gIAlu-s(com.darkdeveloper.kawaiianimes.domain.model.DownloadRequest kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+queueDownload-bMdYcbs(int java.lang.String java.lang.String int int int kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+pauseDownload-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+resumeDownload-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+deleteDownload-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+refreshStreamUrl-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+processQueue(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+processQueuedDownload(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [17[CASE], 7[TRYBLOCK]], but top level block is 23[SWITCH]
+refreshStreamUrlInternal-yxL6bBk(java.lang.String int int int kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository$RefreshedStream>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.repository.EpisodeRepositoryImpl
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+markAdRewarded(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+markPointUnlocked(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+isPointUnlocked$7899b44e(int kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.data.repository.PlayerRepositoryImpl
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.repository.RemoteProfileFrames
+----------------------------
+
+catalogue$KawaiiAnimesKMP_composeApp(kotlin.coroutines.Continuation<? super java.util.List<com.darkdeveloper.kawaiianimes.data.repository.RemoteFrameOption>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+loadOrNull$KawaiiAnimesKMP_composeApp(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.repository.LocalProfileFrame> )
+  Unable to fully structure code
+load$KawaiiAnimesKMP_composeApp$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+parseManifest(java.lang.String java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+access$parseManifest(com.darkdeveloper.kawaiianimes.data.repository.RemoteProfileFrames java.lang.String java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.repository.SyncRepositoryImpl
+----------------------------
+
+performIncrementalSync-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 17[UNCONDITIONALDOLOOP]
+saveCatalogPage(com.darkdeveloper.kawaiianimes.data.remote.dto.SyncResponseDto kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+performBulkSync-gIAlu-s$112073bb(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.repository.UserListsRepositoryImpl
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+pendingProgress(int kotlin.coroutines.Continuation<? super java.util.List<com.darkdeveloper.kawaiianimes.domain.model.WatchProgress>> )
+  Unable to fully structure code
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+addFavorite-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+removeFavorite-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+addWatching-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+removeWatching-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+addView-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+removeView-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+addWatchLater-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+removeWatchLater-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+serverFirstAdd-yxL6bBk(int kotlin.jvm.functions.Function2<? super java.lang.String, ? super kotlin.coroutines.Continuation<? super java.lang.String>, ? extends java.lang.Object> kotlin.jvm.functions.Function3<? super java.lang.Integer, ? super java.lang.String, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+serverFirstRemove-yxL6bBk(int kotlin.jvm.functions.Function2<? super java.lang.String, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> kotlin.jvm.functions.Function2<? super java.lang.Integer, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+syncAllLists-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+syncAllListsLocked-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[SWITCH], 11[CASE]], but top level block is 2[TRYBLOCK]
+refreshAllLists-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+refreshAllListsLocked-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [51[CASE], 29[SWITCH]], but top level block is 22[TRYBLOCK]
+applyFullLists(com.darkdeveloper.kawaiianimes.data.remote.dto.UserDataDto int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+uploadLocalProgress-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+applyDelta(com.darkdeveloper.kawaiianimes.data.remote.dto.SyncListsDeltaDto int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [11[CASE], 7[SWITCH]], but top level block is 3[TRYBLOCK]
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+updateProgress-gIAlu-s(com.darkdeveloper.kawaiianimes.domain.model.WatchProgress kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+updateProgressLocally-gIAlu-s(com.darkdeveloper.kawaiianimes.domain.model.WatchProgress kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+deleteEpisodeProgress-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+deleteAnimeProgress-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+addToSearchHistory(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+removeFromSearchHistory(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+clearSearchHistory(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+markEpisodeViewed(int int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+unmarkEpisodeViewed(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getMigrationRescueJson-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+getSyncDiagnosticLog-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+clearMigrationRescue-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.repository.WatchProgressDelivery
+----------------------------
+
+save(int com.darkdeveloper.kawaiianimes.domain.model.WatchProgress boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [15[CASE], 12[SWITCH]], but top level block is 1[TRYBLOCK]
+flush(int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[TRYBLOCK]], but top level block is 14[WHILELOOP]
+deleteAnime(int int kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+discardEpisode(int int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+enqueue(int com.darkdeveloper.kawaiianimes.domain.model.WatchProgress kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+remove(int int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.security.CatalogRequestSecurity
+----------------------------
+
+prepareStartup$suspendImpl(com.darkdeveloper.kawaiianimes.data.security.CatalogRequestSecurity java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.security.CatalogStartupDecision> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.security.CatalogStartupCoordinator
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.security.DesktopCatalogRequestSecurity
+----------------------------
+
+clientDevice(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.data.security.ClientDeviceIdentity> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+
+
+com.darkdeveloper.kawaiianimes.data.security.DesktopSecureTokenStore
+----------------------------
+
+<init>(androidx.datastore.core.DataStore<androidx.datastore.preferences.core.Preferences> java.io.File java.lang.String com.darkdeveloper.kawaiianimes.utils.DesktopOperatingSystem long )
+  Unable to fully structure code
+saveToken$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+getToken(kotlin.coroutines.Continuation<? super java.lang.String> )
+  Unable to fully structure code
+  Could not resolve type clashes
+clearToken(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+getSecret$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+clearSecret$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.data.security.PremiumEntitlementManager
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.security.SecureTokenStore
+----------------------------
+
+saveToken$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+getSecret$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+clearSecret$176a1fff(java.lang.String kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.data.session.SavedAccountsManager
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+saveAccount(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+getCredentials(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Pair<java.lang.String, java.lang.String>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+removeAccount(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+clearAllAccounts(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+ensureAccountsLoaded(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.data.session.SessionManager
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Throwable kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+resolvePremiumDeviceConflict-0E7RQCE(com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus java.util.Set<java.lang.String> kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+validateSessionInternal(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.data.update.UpdateChecker
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.di.SharedModulesKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.cast.CastDevicePreference
+----------------------------
+
+sameReceiver(com.darkdeveloper.kawaiianimes.domain.cast.CastDevice com.darkdeveloper.kawaiianimes.domain.cast.CastDevice )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.model.FranchiseTimelineKt
+----------------------------
+
+buildFranchiseTimeline(com.darkdeveloper.kawaiianimes.domain.model.Anime int kotlin.jvm.functions.Function2<? super java.lang.Integer, ? super kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.Anime>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super java.util.List<com.darkdeveloper.kawaiianimes.domain.model.Anime>> )
+  Unable to fully structure code
+buildFranchiseTimeline$findCached(java.util.Map<java.lang.Integer, com.darkdeveloper.kawaiianimes.domain.model.Anime> kotlin.jvm.functions.Function2<? super java.lang.Integer, ? super kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.Anime>, ? extends java.lang.Object> int kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.domain.model.Anime> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.repository.AuthRepository
+----------------------------
+
+getToken$72b156b5(kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.repository.EpisodeRepository
+----------------------------
+
+isPointUnlocked$7899b44e(int kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.search.AnimeSearchMatcher
+----------------------------
+
+rankCandidates(java.lang.String java.util.List<com.darkdeveloper.kawaiianimes.domain.search.AnimeSearchMatcher$SearchCandidate> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.anime.GetLanguagesForAnimeUseCase
+----------------------------
+
+invoke$7899b44e(int com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailViewModel$loadExtras$1 )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.auth.LoginUseCase
+----------------------------
+
+invoke-0E7RQCE(java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.auth.LogoutUseCase
+----------------------------
+
+invoke-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.auth.RegisterUseCase
+----------------------------
+
+invoke-BWLJW6A(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.auth.RequestPasswordCodeUseCase
+----------------------------
+
+invoke-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.auth.RestorePasswordUseCase
+----------------------------
+
+invoke-BWLJW6A(java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.auth.UpdateProfileUseCase
+----------------------------
+
+invoke-hUnOzRk(java.lang.String java.lang.String java.lang.String java.lang.String java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<com.darkdeveloper.kawaiianimes.domain.model.User>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.download.DeleteDownloadUseCase
+----------------------------
+
+invoke-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.download.PauseDownloadUseCase
+----------------------------
+
+invoke-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.download.QueueDownloadUseCase
+----------------------------
+
+invoke-bMdYcbs(int java.lang.String java.lang.String int int int kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.download.ResumeDownloadUseCase
+----------------------------
+
+invoke-gIAlu-s(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.download.StartDownloadUseCase
+----------------------------
+
+invoke-gIAlu-s(com.darkdeveloper.kawaiianimes.domain.model.DownloadRequest kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+authorize-gIAlu-s(kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super kotlin.Result<java.lang.String>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.player.GetEpisodeLanguagesForAnimeUseCase
+----------------------------
+
+invoke$7899b44e(int kotlin.coroutines.jvm.internal.ContinuationImpl )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.sync.BulkSyncUseCase
+----------------------------
+
+invoke-gIAlu-s(kotlin.jvm.functions.Function1<? super java.lang.String, kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.sync.SyncCatalogUseCase
+----------------------------
+
+invoke-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.DeleteAnimeProgressUseCase
+----------------------------
+
+invoke-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.DeleteEpisodeProgressUseCase
+----------------------------
+
+invoke-gIAlu-s(int kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.HasAnyLocalListsUseCase
+----------------------------
+
+invoke$72b156b5(com.darkdeveloper.kawaiianimes.ui.home.HomeViewModel$syncUserListsInternal$1 )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.MigrateGuestDataUseCase
+----------------------------
+
+invoke$72b156b5(com.darkdeveloper.kawaiianimes.ui.home.HomeViewModel$syncUserListsInternal$1 )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.NeedsReverseSyncUseCase
+----------------------------
+
+invoke$72b156b5(com.darkdeveloper.kawaiianimes.ui.home.HomeViewModel$syncUserListsInternal$1 )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.RefreshUserListsUseCase
+----------------------------
+
+invoke-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.SyncUserListsUseCase
+----------------------------
+
+invoke-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.ToggleFavoriteUseCase
+----------------------------
+
+invoke-0E7RQCE(int boolean kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.ToggleViewUseCase
+----------------------------
+
+invoke-0E7RQCE(int boolean kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.ToggleWatchLaterUseCase
+----------------------------
+
+invoke-0E7RQCE(int boolean kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.ToggleWatchingUseCase
+----------------------------
+
+invoke-0E7RQCE(int boolean kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.UpdateProgressUseCase
+----------------------------
+
+invoke-gIAlu-s(com.darkdeveloper.kawaiianimes.domain.model.WatchProgress kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.domain.usecase.user.UploadLocalProgressUseCase
+----------------------------
+
+invoke-IoAF18A(kotlin.coroutines.Continuation<? super kotlin.Result<kotlin.Unit>> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.native.DesktopNativeRuntime
+----------------------------
+
+hasEveryManifestFile(java.io.File java.io.File )
+  Unable to fully structure code
+payload_delegate$lambda$0()
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailScreenKt
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+AnimeDetailScreen$markSelectedViewed(androidx.compose.runtime.State<com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailUiState> com.darkdeveloper.kawaiianimes.ui.anime.episodes.EpisodeSelection com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailViewModel )
+  Unable to fully structure code
+AnimeDetailScreen$lambda$53$0$6(java.util.List com.darkdeveloper.kawaiianimes.domain.model.Anime androidx.compose.runtime.MutableState com.darkdeveloper.kawaiianimes.ui.navigation.AppNavigator androidx.compose.runtime.State androidx.compose.animation.AnimatedVisibilityScope androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailSectionsKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailViewModel
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+loadEpisodeLanguages(java.util.List<com.darkdeveloper.kawaiianimes.domain.model.Episode> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+loadExtras(com.darkdeveloper.kawaiianimes.domain.model.Anime kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+handleToggleError(java.lang.Object java.lang.String boolean )
+  Unable to fully structure code
+access$handleToggleError(com.darkdeveloper.kawaiianimes.ui.anime.AnimeDetailViewModel java.lang.Object java.lang.String boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.anime.DetailHeroKt
+----------------------------
+
+HeroMeta(com.darkdeveloper.kawaiianimes.domain.model.Anime androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.anime.episodes.DesktopEpisodeSectionKt
+----------------------------
+
+DesktopEpisodeSection$lambda$5$1$3(com.darkdeveloper.kawaiianimes.ui.anime.episodes.EpisodeBrowserState com.darkdeveloper.kawaiianimes.ui.anime.episodes.EpisodeDensity int java.lang.Integer com.darkdeveloper.kawaiianimes.ui.anime.episodes.EpisodeSectionData java.lang.Integer com.darkdeveloper.kawaiianimes.ui.anime.episodes.EpisodeSelection com.darkdeveloper.kawaiianimes.ui.anime.episodes.EpisodeSectionActions float androidx.compose.animation.AnimatedContentScope java.util.List androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailNavigation
+----------------------------
+
+next(com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailZone com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailMove com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailLayout )
+  Unable to fully structure code
+fromSection(com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailZone$Section com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailMove com.darkdeveloper.kawaiianimes.ui.anime.episodes.DetailLayout )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.auth.AuthViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+checkPremiumAfterLogin(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.auth.DesktopRecoveryScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+DesktopRecoveryScreen$lambda$24(com.darkdeveloper.kawaiianimes.ui.auth.AuthViewModel androidx.compose.ui.focus.FocusRequester androidx.compose.runtime.MutableState androidx.compose.runtime.MutableState androidx.compose.runtime.State androidx.compose.runtime.MutableState androidx.compose.runtime.MutableState androidx.compose.foundation.layout.ColumnScope androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.auth.PasswordRecoveryScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.auth.PremiumDeviceConflictHostKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+PremiumDeviceConflictDialog$lambda$12(java.util.Set boolean boolean boolean boolean kotlin.jvm.functions.Function1 androidx.compose.runtime.MutableState androidx.compose.runtime.MutableState com.darkdeveloper.kawaiianimes.domain.model.PremiumSessionStatus androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.branding.ChristmasGiftDialogKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.branding.ChristmasGreetingDialogKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+ChristmasGreetingHost(boolean androidx.compose.runtime.Composer int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.branding.ChristmasSnowKt
+----------------------------
+
+christmasSnow(androidx.compose.ui.Modifier com.darkdeveloper.kawaiianimes.ui.branding.ChristmasSnowStyle boolean androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.browse.AnimeListLogic
+----------------------------
+
+apply(java.util.List<com.darkdeveloper.kawaiianimes.domain.model.Anime> com.darkdeveloper.kawaiianimes.ui.browse.AnimeFilters )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.browse.GridRevealKt
+----------------------------
+
+revealItem(androidx.compose.foundation.lazy.grid.LazyGridState int int int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.AutoFocusKt
+----------------------------
+
+requestWhenReady(androidx.compose.ui.focus.FocusRequester kotlin.jvm.functions.Function0<java.lang.Boolean> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.CardTitleMarqueeKt
+----------------------------
+
+rememberCardTitleModifiers(androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+rememberCardTitleModifiers$lambda$9$0(androidx.compose.runtime.MutableState androidx.compose.ui.layout.LayoutCoordinates )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.DesktopToastKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.KawaiiToastKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.KeyboardFocusGuardKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.ListGenericWithFiltersKt
+----------------------------
+
+ListGenericWithFilters$lambda$8$0(java.util.List kotlin.jvm.functions.Function1 kotlin.jvm.functions.Function1 kotlin.jvm.functions.Function1 androidx.compose.runtime.MutableState kotlin.jvm.functions.Function1 kotlin.jvm.functions.Function1 androidx.compose.runtime.MutableState kotlin.jvm.functions.Function1 )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.components.OptionPickerModalKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.common.FrameThemeEffectsKt
+----------------------------
+
+FrameThemeEffects$lambda$2$0(androidx.compose.runtime.State androidx.compose.ui.graphics.Path java.lang.String androidx.compose.ui.graphics.drawscope.DrawScope )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.components.common.NewPremiumFrameMotionKt
+----------------------------
+
+drawNewPremiumEffects(androidx.compose.ui.graphics.drawscope.DrawScope java.util.List<com.darkdeveloper.kawaiianimes.ui.components.common.NativeFrameEffect> float androidx.compose.ui.graphics.Path )
+  Unable to fully structure code
+drawFrameStreams-ulV41r8(androidx.compose.ui.graphics.drawscope.DrawScope java.lang.String float float long long androidx.compose.ui.graphics.Path )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.components.common.PremiumProfileImageKt
+----------------------------
+
+PremiumProfileImage-osbwsH8(java.lang.String boolean float androidx.compose.ui.Modifier com.darkdeveloper.kawaiianimes.domain.model.ProfileAppearance boolean androidx.compose.runtime.Composer int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.debug.DebugSyncViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.directorio.calendar.CalendarEpisodeKt
+----------------------------
+
+calendarEpisodeLabel(int com.darkdeveloper.kawaiianimes.domain.model.Episode long )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.directorio.calendar.CalendarViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.directorio.calendar.DesktopCalendarScreenKt
+----------------------------
+
+DesktopCalendarScreen$lambda$22$5$2$0$0$1(java.util.List androidx.compose.runtime.State androidx.compose.runtime.MutableState kotlin.jvm.functions.Function1 androidx.compose.runtime.MutableState androidx.compose.runtime.MutableState androidx.compose.foundation.lazy.grid.LazyGridItemScope int androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.downloads.DesktopDownloadsScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.downloads.DownloadsViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 5[SWITCH]
+refreshAvailableDiskSpace(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.episodes.EpisodesViewModel
+----------------------------
+
+loadLanguages(java.util.List<com.darkdeveloper.kawaiianimes.domain.model.Episode> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [2[TRYBLOCK]], but top level block is 16[WHILELOOP]
+
+
+com.darkdeveloper.kawaiianimes.ui.episodes.LanguageSelectionScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.episodes.LanguageSelectionScreen_desktopKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.episodes.LanguageSelectionViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.explore.ExploreScreenKt
+----------------------------
+
+invoke(androidx.compose.foundation.lazy.LazyItemScope int androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.explore.ExploreViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [1[CASE]], but top level block is 6[SWITCH]
+
+
+com.darkdeveloper.kawaiianimes.ui.genres.DesktopGenresViewModel
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.genres.GenreCatalogKt
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.genres.GenreHeroKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.genres.SqlGenreCountSource
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.home.DesktopHeroBannerKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+HeroMeta(com.darkdeveloper.kawaiianimes.domain.model.Anime androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.home.HomeCarouselSectionKt
+----------------------------
+
+DesktopCarouselSection(java.lang.String java.util.List<? extends T> androidx.compose.ui.Modifier kotlin.jvm.functions.Function0<kotlin.Unit> com.darkdeveloper.kawaiianimes.ui.home.SectionFocus kotlin.jvm.functions.Function1<? super T, kotlin.Unit> kotlin.jvm.functions.Function4<? super T, ? super java.lang.Boolean, ? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit> androidx.compose.runtime.Composer int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.home.HomeLayoutSupportKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.home.HomeScreenKt
+----------------------------
+
+ensureItemVisible(androidx.compose.foundation.lazy.LazyListState int kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.home.HomeViewModel
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invoke(kotlinx.coroutines.flow.FlowCollector java.lang.Object[] kotlin.coroutines.Continuation )
+  Ignored method signature, as it can't be verified against descriptor
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+syncUserListsInternal(kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.home.RefreshOverlayKt
+----------------------------
+
+rememberRefreshBlur(com.darkdeveloper.kawaiianimes.ui.home.HomeRefreshBus androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Recovered potentially malformed switches.  Disable with '--allowmalformedswitch false'
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.navigation.AppNavigationGraphKt
+----------------------------
+
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+invoke(java.lang.Object androidx.compose.runtime.Composer int )
+  Ignored method signature, as it can't be verified against descriptor
+
+
+com.darkdeveloper.kawaiianimes.ui.navigation.AppNavigationKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.navigation.AppNavigation_desktopKt
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+HomeContent$lambda$22(com.darkdeveloper.kawaiianimes.ui.home.HomeRefreshBus kotlin.jvm.functions.Function0 java.util.List androidx.compose.runtime.MutableState androidx.compose.runtime.MutableIntState androidx.compose.runtime.MutableState float com.darkdeveloper.kawaiianimes.ui.navigation.AppNavigator com.darkdeveloper.kawaiianimes.data.session.SessionManager androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.navigation.ComposableSingletons$AppNavigationGraphKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.navigation.DesktopRailKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.notifications.NotificationInboxButtonKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.extract.FilemoonExtractor
+----------------------------
+
+extractDeltaApi(java.lang.String io.ktor.client.HttpClient kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.extract.ExtractionResult> )
+  Could not resolve type clashes
+  Unable to fully structure code
+decryptPlayback(kotlinx.serialization.json.JsonObject java.lang.String )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.player.extract.LuluStreamExtractor
+----------------------------
+
+extract(java.lang.String io.ktor.client.HttpClient kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.extract.ExtractionResult> )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.extract.StreamExtractorService
+----------------------------
+
+extractInternal(com.darkdeveloper.kawaiianimes.domain.model.ServerPlayer boolean kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.extract.ExtractionResult> )
+  Unable to fully structure code
+extractFirst(java.util.List<com.darkdeveloper.kawaiianimes.domain.model.ServerPlayer> kotlin.jvm.functions.Function1<? super com.darkdeveloper.kawaiianimes.domain.model.ServerPlayer, kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Pair<com.darkdeveloper.kawaiianimes.domain.model.ServerPlayer, ? extends com.darkdeveloper.kawaiianimes.ui.player.extract.ExtractionResult>> )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.player.extract.StreamWishExtractor
+----------------------------
+
+extract(java.lang.String io.ktor.client.HttpClient kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.extract.ExtractionResult> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.extract.VoeSXExtractor
+----------------------------
+
+extract(java.lang.String io.ktor.client.HttpClient kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.extract.ExtractionResult> )
+  Could not resolve type clashes
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.mpv.BundledAnime4KShaderStore
+----------------------------
+
+payloads_delegate$lambda$0(com.darkdeveloper.kawaiianimes.ui.player.mpv.BundledAnime4KShaderStore )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.player.platform.DesktopHlsProxy
+----------------------------
+
+loadResource(java.lang.String com.darkdeveloper.kawaiianimes.data.network.StreamingResourceKind com.darkdeveloper.kawaiianimes.ui.player.platform.DesktopHlsProxy$SourceSession boolean kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.platform.DesktopHlsProxy$UpstreamBody> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Started 2 blocks at once
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [18[SWITCH], 25[CASE]], but top level block is 7[TRYBLOCK]
+
+
+com.darkdeveloper.kawaiianimes.ui.player.platform.DesktopMediaDiagnosticLog
+----------------------------
+
+record(java.lang.String )
+  Unable to fully structure code
+resolveLogFile$KawaiiAnimesKMP_composeApp()
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.platform.LinuxVideoAccelerationSupport
+----------------------------
+
+configureLibvaDriversPathEnvironment$KawaiiAnimesKMP_composeApp()
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.platform.PlatformPlayer
+----------------------------
+
+ensureInitialized(long kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+renderLoopGl(kotlinx.coroutines.channels.Channel<kotlin.Unit> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+renderLoopSw(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+eventLoop(com.darkdeveloper.kawaiianimes.ui.player.mpv.LibMpv com.sun.jna.Pointer )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+snapshotDurationMs()
+  Unable to fully structure code
+  Could not resolve type clashes
+applyAnime4KQuality(com.darkdeveloper.kawaiianimes.ui.player.mpv.Anime4KShaderManager$Quality )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+access$eventLoop(com.darkdeveloper.kawaiianimes.ui.player.platform.PlatformPlayer com.darkdeveloper.kawaiianimes.ui.player.mpv.LibMpv com.sun.jna.Pointer )
+  Unable to fully structure code
+  Could not resolve type clashes
+access$renderLoopSw(com.darkdeveloper.kawaiianimes.ui.player.platform.PlatformPlayer kotlin.coroutines.Continuation )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.CommonSeekbarKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.DesktopCastUiKt
+----------------------------
+
+rememberDesktopCastUi(com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlayerViewModel com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlayerUiState com.darkdeveloper.kawaiianimes.ui.player.platform.PlaybackState com.darkdeveloper.kawaiianimes.ui.player.platform.PlatformPlayer androidx.compose.material3.SnackbarHostState boolean kotlin.jvm.functions.Function0<kotlin.Unit> androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.HoldPlaybackSpeedKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.PlayerScreen_desktopKt
+----------------------------
+
+PlayerScreen(com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlayerViewModel com.darkdeveloper.kawaiianimes.ui.navigation.PlayerKey kotlin.jvm.functions.Function0<kotlin.Unit> kotlin.jvm.functions.Function3<? super java.lang.Integer, ? super java.lang.Integer, ? super java.lang.String, kotlin.Unit> androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+PlayerScreen$lambda$94$0$syncOverlayBounds(java.util.concurrent.atomic.AtomicBoolean kotlin.jvm.internal.Ref$BooleanRef com.darkdeveloper.kawaiianimes.ui.player.platform.PlatformPlayer java.awt.Window boolean androidx.compose.runtime.State<java.lang.Boolean> javax.swing.JWindow androidx.compose.runtime.State<com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlayerUiState> androidx.compose.runtime.State<? extends com.darkdeveloper.kawaiianimes.ui.player.screen.DesktopPlayerDialog> androidx.compose.runtime.State<java.lang.Boolean> java.util.concurrent.atomic.AtomicReference<javax.swing.JWindow> androidx.compose.runtime.State<com.darkdeveloper.kawaiianimes.ui.player.screen.DesktopCastUi> androidx.compose.runtime.State<java.lang.Boolean> androidx.compose.runtime.State<java.lang.Boolean> androidx.compose.runtime.State<com.darkdeveloper.kawaiianimes.ui.player.screen.DesktopSeekFeedback> androidx.compose.runtime.State<java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+PlayerScreen$lambda$79$0(com.darkdeveloper.kawaiianimes.ui.player.screen.DesktopCastUi boolean boolean boolean kotlin.jvm.functions.Function0 kotlin.jvm.functions.Function1 androidx.compose.runtime.MutableState androidx.compose.runtime.MutableState com.darkdeveloper.kawaiianimes.ui.player.error.PlayerError androidx.compose.runtime.State com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlayerViewModel kotlin.jvm.functions.Function0 androidx.compose.runtime.State com.darkdeveloper.kawaiianimes.ui.player.platform.PlatformPlayer androidx.compose.runtime.State androidx.compose.runtime.State androidx.compose.runtime.MutableState androidx.compose.runtime.MutableState java.awt.event.KeyEvent )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.PlayerVerticalGestureControlsKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.TouchSeekFeedbackKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.screen.TouchSeekState
+----------------------------
+
+seek(long long long kotlin.jvm.functions.Function1<? super java.lang.Long, kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.viewmodel.AdNetworkPollingKt
+----------------------------
+
+pollAdNetwork(kotlin.jvm.functions.Function0<java.lang.Boolean> kotlin.jvm.functions.Function1<? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.jvm.functions.Function2<? super java.lang.Boolean, ? super kotlin.coroutines.Continuation<? super java.lang.Boolean>, ? extends java.lang.Object> kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlaybackSpeedHoldKey
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.player.viewmodel.PlayerViewModel
+----------------------------
+
+emit(boolean kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+allowedResolvedServers(java.util.List<com.darkdeveloper.kawaiianimes.ui.player.viewmodel.ResolvedServer> )
+  Unable to fully structure code
+  Could not resolve type clashes
+requestEpisodeChangeTargetInternal(int long kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+validateOnlineAdNetwork(int int java.lang.String long java.lang.Long kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+loadEpisodeMetadata(int int long kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [8[SWITCH], 15[CASE]], but top level block is 7[TRYBLOCK]
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+finishPendingServerFallbackIfExhausted(int int java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+onPlaybackError(int java.lang.String )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+restoreProgress(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+castStartPositionMs(kotlin.coroutines.Continuation<? super java.lang.Long> )
+  Unable to fully structure code
+resumeAfterAd$KawaiiAnimesKMP_composeApp()
+  Unable to fully structure code
+updateCachedState(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[SWITCH], 8[CASE]], but top level block is 0[TRYBLOCK]
+
+
+com.darkdeveloper.kawaiianimes.ui.player.viewmodel.StreamCache
+----------------------------
+
+put(java.lang.String com.darkdeveloper.kawaiianimes.ui.player.viewmodel.ResolvedServer kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+getServers(java.lang.String kotlin.coroutines.Continuation<? super java.util.List<com.darkdeveloper.kawaiianimes.ui.player.viewmodel.ResolvedServer>> )
+  Unable to fully structure code
+getBestServer(java.lang.String kotlin.coroutines.Continuation<? super com.darkdeveloper.kawaiianimes.ui.player.viewmodel.ResolvedServer> )
+  Unable to fully structure code
+hasLanguage(java.lang.String kotlin.coroutines.Continuation<? super java.lang.Boolean> )
+  Unable to fully structure code
+cachedLanguages(kotlin.coroutines.Continuation<? super java.util.Set<java.lang.String>> )
+  Unable to fully structure code
+removeServer(java.lang.String kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+  Could not resolve type clashes
+clear(kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.points.KawaiiPointsScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.points.PointsViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.DesktopProfileScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.ProfileColorPickerKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.ProfileEditModalKt
+----------------------------
+
+ProfileEditModal$lambda$1(java.lang.String java.lang.String boolean kotlin.jvm.functions.Function0 kotlin.jvm.functions.Function4 java.lang.String kotlin.jvm.functions.Function2 androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.ProfileHeroKt
+----------------------------
+
+ActionPill(com.darkdeveloper.kawaiianimes.ui.profile.ProfileAction boolean java.lang.String kotlin.jvm.functions.Function0<kotlin.Unit> androidx.compose.runtime.Composer int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.ProfileScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Exception : org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [6[CASE], 3[SWITCH]], but top level block is 2[TRYBLOCK]
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.ProfileViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+saveAvatarLocally(com.darkdeveloper.kawaiianimes.domain.model.User byte[] kotlin.coroutines.Continuation<? super kotlin.Unit> )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.RemoteFramesDialogKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.appearance.AppearanceControlsKt
+----------------------------
+
+ChipControl(com.darkdeveloper.kawaiianimes.ui.profile.appearance.AppearanceControl boolean kotlin.jvm.functions.Function0<kotlin.Unit> androidx.compose.ui.Modifier androidx.compose.runtime.Composer int int )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.appearance.AppearanceModalKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.profile.appearance.AppearanceModel
+----------------------------
+
+apply(com.darkdeveloper.kawaiianimes.ui.profile.appearance.AppearanceControl com.darkdeveloper.kawaiianimes.domain.model.ProfileAppearance boolean )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.search.DesktopSearchScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+  Could not resolve type clashes
+
+
+com.darkdeveloper.kawaiianimes.ui.search.SearchViewModel
+----------------------------
+
+collect(kotlinx.coroutines.flow.FlowCollector kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+emit(java.lang.Object kotlin.coroutines.Continuation )
+  Unable to fully structure code
+  Could not resolve type clashes
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.settings.DesktopSettingsScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.settings.SettingsViewModel
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code
+
+
+com.darkdeveloper.kawaiianimes.ui.splash.SplashScreenKt
+----------------------------
+
+invokeSuspend(java.lang.Object )
+  Unable to fully structure code

@@ -1,0 +1,36 @@
+HTTP/1.1 302 Found
+Server: ddos-guard
+Connection: keep-alive
+Keep-Alive: timeout=60
+Set-Cookie: __ddg8_=qNfNLyZm6fdkmpdA; Domain=.brittanytotalunder.com; Path=/; Expires=Tue, 29-Dec-2026 04:48:19 GMT
+Set-Cookie: __ddg10_=1798518499; Domain=.brittanytotalunder.com; Path=/; Expires=Tue, 29-Dec-2026 04:48:19 GMT
+Set-Cookie: __ddg9_=177.11.255.162; Domain=.brittanytotalunder.com; Path=/; Expires=Tue, 29-Dec-2026 04:48:19 GMT
+Strict-Transport-Security: max-age=2628000
+Content-Security-Policy: upgrade-insecure-requests;
+Set-Cookie: __ddg1_=GM1ah9VntwDAkAvFscDK; Domain=.brittanytotalunder.com; HttpOnly; Path=/; Expires=Wed, 29-Dec-2027 04:28:19 GMT
+Content-Type: text/html; charset=utf-8
+Cache-Control: no-cache, private
+Date: Tue, 29 Dec 2026 04:28:19 GMT
+Location: https://brittanytotalunder.com/access/eyJpdiI6IklkZWZTdEI2MWJ5NzBXd0dFZTRUMmc9PSIsInZhbHVlIjoiR3hUZXdvSHBwTkMrRzkyRHI4WEpYcjNJTU81SUVjMlA2ZXV6MTdCcS9MT0dBM2o3akkxK0ErWTRJMGNjS3c3Szl6U0lMT2MyTXhaSE1IMkhsckt4dWZWcTZ5blBqU3FOcmkxbENadm5ZY009IiwibWFjIjoiODk4NTllMzBhMDIxNWU5YTUxNmM0MDk1ZWVmYjQ3ZDUyZDU2YWFmYjFiYzZlNmYzNDgwMWQ0MGE1Mzc0ZmYyZSIsInRhZyI6IiJ9?o=1
+Set-Cookie: XSRF-TOKEN=eyJpdiI6Im9NU05mMStKT3B4R3JSc2hGZStwbVE9PSIsInZhbHVlIjoiN0dBWkxpRkVsa1lCVHlUdlpoRGJKUEJGWnhFMzJVbk1YdVMrOWM2blVHRisyd2NlaExNdWJlZ3I4RGRWRDFpWENra2pnT3cvek5pVm1hb2h3amczWUVnaHl4MjVoZFYyZkZyVVV2dzVYZTF3ZTNJNHFwS2pZaWp5QlltcmNJTmUiLCJtYWMiOiJjNTk0MzY1ZjU4NGQ2YjA0NzllOWRhM2Y0ZGM5MWQzZTA3MmI4OWFlOGVkYTlmMWNiOGMyNTE1MDA2MTI1YzE3IiwidGFnIjoiIn0%3D; expires=Tue, 29 Dec 2026 05:58:19 GMT; Max-Age=5400; path=/; secure; samesite=none; partitioned
+Set-Cookie: voe_session=eyJpdiI6IldGcXp6dXczVXVUem5EblB0YkxFTHc9PSIsInZhbHVlIjoiNGZxQVVLdmsyRlR1OXNnN2VldWJwU0w0T1BqbDEvYkpxU3Fqd0U2L2FtSk9rcHZRUE1KWWx0WjJVNFhEckppMkpnOFFFL2RwNTdHMGpyU2ZhSURnM0NYNmtsT0pxa0VXNVhJNE9rdzJxdUVKSXY4ZjVkbkI3TXBPTnBtMTNaZUIiLCJtYWMiOiIwNDBlMDI3MTU2OTJkNjRjMzY1M2Y1M2I2YWNkNDUyNzQ0YmFiNzU5MGQxN2FjMjU2ZWUyZTc5OTlhNzk4MjEzIiwidGFnIjoiIn0%3D; expires=Tue, 29 Dec 2026 05:58:19 GMT; Max-Age=5400; path=/; secure; httponly; samesite=none; partitioned
+Transfer-Encoding: chunked
+
+HTTP/1.1 200 OK
+Server: ddos-guard
+Connection: keep-alive
+Keep-Alive: timeout=60
+Set-Cookie: __ddg8_=dyRIjJmmLUVlgyjC; Domain=.brittanytotalunder.com; Path=/; Expires=Tue, 29-Dec-2026 04:48:19 GMT
+Set-Cookie: __ddg10_=1798518499; Domain=.brittanytotalunder.com; Path=/; Expires=Tue, 29-Dec-2026 04:48:19 GMT
+Set-Cookie: __ddg9_=177.11.255.162; Domain=.brittanytotalunder.com; Path=/; Expires=Tue, 29-Dec-2026 04:48:19 GMT
+Strict-Transport-Security: max-age=2628000
+Content-Security-Policy: upgrade-insecure-requests;
+Set-Cookie: __ddg1_=ex8fzQW5lNf5aezPe6uz; Domain=.brittanytotalunder.com; HttpOnly; Path=/; Expires=Wed, 29-Dec-2027 04:28:19 GMT
+Content-Type: text/html; charset=utf-8
+Vary: Accept-Encoding
+Cache-Control: no-cache, private
+Date: Tue, 29 Dec 2026 04:28:19 GMT
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImU4eks3WUdZOGJ1alVaOWZZajZFbHc9PSIsInZhbHVlIjoiNWQ3WlQ0ZVpPVElDZzJSYVlIYTE4cUUxaEQ4dUMxaU5tZGYzR0lDTUcyY0ltY2YrOWZRNmlvWFdSOHNHei9ndzdRbDR4TEVRVTQwaGJMRWw2T3VtY1ltZHBNWDcvRk1mNmpNWVk4dXMvd2lVYjE1bEJ1Nll5T09vK1RaTno5RHMiLCJtYWMiOiIxYzY4MWQxYjQ3YjMyMjg2YjQwZjQ5MTViYzBhMTg2NTRlMDdhNTQxZGFhMTVjNDYyZDE2Y2JlYjkyMDdkNTgzIiwidGFnIjoiIn0%3D; expires=Tue, 29 Dec 2026 05:58:19 GMT; Max-Age=5400; path=/; secure; samesite=none; partitioned
+Set-Cookie: voe_session=eyJpdiI6IkpXMTBuQlRsWkM2UFVGb3o1MUxTdnc9PSIsInZhbHVlIjoiSlpIa3VzRnFpUnE4K1FYbkxtQ2x1cWl3Tjl2eVV6YWNQZDRsS0ZaWDBaeEhtb2RqMldiNWdJbXZDdVdZYU5UcW9jZFpTZFJaRmphNjVmS3NzSFVQcmdIc0sxYUtXY0Z0TDJQNzdJckpNRi9hZ2dJbU5LY05qcXZBWmFyc0NyTzgiLCJtYWMiOiJlMmRiNDM1MzFkNGE5ZDJhNTJiYjg5YzcxMmE5YjRjZTI2MGNkYmE3ZDhhZjA4OTg5ZTIwZTg1YjM3NmZkMmNhIiwidGFnIjoiIn0%3D; expires=Tue, 29 Dec 2026 05:58:19 GMT; Max-Age=5400; path=/; secure; httponly; samesite=none; partitioned
+Transfer-Encoding: chunked
+

@@ -1,0 +1,65 @@
+package com.darkdeveloper.kawaiianimes.ui.browse;
+
+import androidx.compose.runtime.internal.StabilityInferred;
+import kotlin.Metadata;
+import kotlin.jvm.JvmField;
+
+/* JADX INFO: compiled from: BrowsePickers.kt */
+/* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/ui/browse/BrowsePicker.class */
+@StabilityInferred(parameters = 1)
+@Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\b\n\u0002\b\n\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0081\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\t\u0010\n\u001a\u00020\u0003HÆ\u0003J\t\u0010\u000b\u001a\u00020\u0003HÆ\u0003J\u001d\u0010\f\u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u0003HÆ\u0001J\u0014\u0010\r\u001a\u00020\u000e2\b\u0010\u000f\u001a\u0004\u0018\u00010\u0001HÖ\u0083\u0004J\n\u0010\u0010\u001a\u00020\u0003HÖ\u0081\u0004J\n\u0010\u0011\u001a\u00020\u0012HÖ\u0081\u0004R\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bR\u0011\u0010\u0004\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\t\u0010\bÊ\u0001\f\b\u0014\u0012\b\b\u0015\u0012\u0004\b\u0003\u0010\u0002¨\u0006\u0013"}, d2 = {"Lcom/darkdeveloper/kawaiianimes/ui/browse/BrowsePicker;", "", "control", "", "cursor", "<init>", "(II)V", "getControl", "()I", "getCursor", "component1", "component2", "copy", "equals", "", "other", "hashCode", "toString", "", "KawaiiAnimesKMP:composeApp", "Landroidx/compose/runtime/internal/StabilityInferred;", "parameters"})
+public final /* data */ class BrowsePicker {
+    private final int control;
+    private final int cursor;
+
+    @JvmField
+    private static int $stable;
+
+    private int component1() {
+        return this.control;
+    }
+
+    private int component2() {
+        return this.cursor;
+    }
+
+    private static BrowsePicker copy(int control, int cursor) {
+        return new BrowsePicker(control, cursor);
+    }
+
+    public final String toString() {
+        return "BrowsePicker(control=" + this.control + ", cursor=" + this.cursor + ")";
+    }
+
+    public final int hashCode() {
+        return (Integer.hashCode(this.control) * 31) + Integer.hashCode(this.cursor);
+    }
+
+    public final boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof BrowsePicker)) {
+            return false;
+        }
+        BrowsePicker browsePicker = (BrowsePicker) other;
+        return this.control == browsePicker.control && this.cursor == browsePicker.cursor;
+    }
+
+    public BrowsePicker(int control, int cursor) {
+        this.control = control;
+        this.cursor = cursor;
+    }
+
+    public final int getControl() {
+        return this.control;
+    }
+
+    public final int getCursor() {
+        return this.cursor;
+    }
+
+    public static /* synthetic */ BrowsePicker copy$default$29e4c024(BrowsePicker browsePicker, int i, int i2, int i3) {
+        return new BrowsePicker(browsePicker.control, i2);
+    }
+}

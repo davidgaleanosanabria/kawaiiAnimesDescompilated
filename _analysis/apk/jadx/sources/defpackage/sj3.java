@@ -1,0 +1,11 @@
+package defpackage;
+
+import android.content.Context;
+
+/* JADX INFO: compiled from: r8-map-id-24dc0fd0101331642c866da720077f15808490b0e26c437b64a19659683d9592 */
+/* JADX INFO: loaded from: classes.dex */
+public interface sj3 {
+    int b(Context context, String str, boolean z);
+
+    int c(Context context, String str);
+}

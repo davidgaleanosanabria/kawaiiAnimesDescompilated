@@ -1,0 +1,184 @@
+package com.darkdeveloper.kawaiianimes.data.repository;
+
+import com.darkdeveloper.kawaiianimes.data.session.SessionState;
+import com.darkdeveloper.kawaiianimes.domain.model.User;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.Boxing;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SpillingKt;
+import kotlin.jvm.internal.SourceDebugExtension;
+import kotlinx.coroutines.flow.Flow;
+import kotlinx.coroutines.flow.FlowCollector;
+
+/* JADX INFO: compiled from: SafeCollector.common.kt */
+/* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/repository/DesktopDownloadRepository$special$$inlined$map$1.class */
+@Metadata(mv = {2, 4, 0}, k = 1, xi = 48, d1 = {"\u0000\u0019\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004*\u0001\u0000\b\n\u0018\u00002\b\u0012\u0004\u0012\u00028\u00000\u0001J\u001c\u0010\u0002\u001a\u00020\u00032\f\u0010\u0004\u001a\b\u0012\u0004\u0012\u00028\u00000\u0005H\u0096@¢\u0006\u0002\u0010\u0006¨\u0006\u0007¸\u0006\t"}, d2 = {"kotlinx/coroutines/flow/internal/SafeCollector_commonKt$unsafeFlow$1", "Lkotlinx/coroutines/flow/Flow;", "collect", "", "collector", "Lkotlinx/coroutines/flow/FlowCollector;", "(Lkotlinx/coroutines/flow/FlowCollector;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", "kotlinx-coroutines-core", "kotlinx/coroutines/flow/FlowKt__EmittersKt$unsafeTransform$$inlined$unsafeFlow$1", "kotlinx/coroutines/flow/FlowKt__TransformKt$map$$inlined$unsafeTransform$1"})
+@SourceDebugExtension({"SMAP\nSafeCollector.common.kt\nKotlin\n*S Kotlin\n*F\n+ 1 SafeCollector.common.kt\nkotlinx/coroutines/flow/internal/SafeCollector_commonKt$unsafeFlow$1\n+ 2 Emitters.kt\nkotlinx/coroutines/flow/FlowKt__EmittersKt\n*L\n1#1,111:1\n46#2,4:112\n*E\n"})
+public final class DesktopDownloadRepository$special$$inlined$map$1 implements Flow<Integer> {
+    private /* synthetic */ Flow $this_unsafeTransform$inlined;
+
+    /* JADX INFO: renamed from: com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository$special$$inlined$map$1$1, reason: invalid class name */
+    /* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/repository/DesktopDownloadRepository$special$$inlined$map$1$1.class */
+    @Metadata(mv = {2, 4, 0}, k = 3, xi = 48)
+    @DebugMetadata(f = "DesktopDownloadRepository.kt", l = {112}, nl = {115}, i = {0, 0, 0}, s = {"L$0", "L$1", "L$2"}, n = {"collector", "$completion", "$this$unsafeTransform_u24lambda_u240"}, m = "collect", c = "com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository$special$$inlined$map$1", v = 2)
+    public static final class AnonymousClass1 extends ContinuationImpl {
+        /* synthetic */ Object result;
+        int label;
+        Object L$0;
+        Object L$1;
+        Object L$2;
+
+        public AnonymousClass1(Continuation $completion) {
+            super($completion);
+        }
+
+        public final Object invokeSuspend(Object $result) {
+            this.result = $result;
+            this.label |= Integer.MIN_VALUE;
+            return DesktopDownloadRepository$special$$inlined$map$1.this.collect(null, (Continuation) this);
+        }
+    }
+
+    /* JADX INFO: renamed from: com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository$special$$inlined$map$1$2, reason: invalid class name */
+    /* JADX INFO: compiled from: Emitters.kt */
+    /* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/repository/DesktopDownloadRepository$special$$inlined$map$1$2.class */
+    @Metadata(mv = {2, 4, 0}, k = 3, xi = 48)
+    @SourceDebugExtension({"SMAP\nEmitters.kt\nKotlin\n*S Kotlin\n*F\n+ 1 Emitters.kt\nkotlinx/coroutines/flow/FlowKt__EmittersKt$unsafeTransform$1$1\n+ 2 Transform.kt\nkotlinx/coroutines/flow/FlowKt__TransformKt\n+ 3 DesktopDownloadRepository.kt\ncom/darkdeveloper/kawaiianimes/data/repository/DesktopDownloadRepository\n*L\n1#1,216:1\n50#2:217\n87#3:218\n*E\n"})
+    public static final class AnonymousClass2<T> implements FlowCollector {
+        private /* synthetic */ FlowCollector $this_unsafeFlow;
+
+        /* JADX INFO: renamed from: com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository$special$$inlined$map$1$2$1, reason: invalid class name */
+        /* JADX INFO: loaded from: composeApp-desktop.jar:com/darkdeveloper/kawaiianimes/data/repository/DesktopDownloadRepository$special$$inlined$map$1$2$1.class */
+        @Metadata(mv = {2, 4, 0}, k = 3, xi = 48)
+        @DebugMetadata(f = "DesktopDownloadRepository.kt", l = {217}, nl = {47}, i = {0, 0, 0, 0}, s = {"L$0", "L$1", "L$2", "L$3"}, n = {"value", "$completion", "value", "$this$map_u24lambda_u240"}, m = "emit", c = "com.darkdeveloper.kawaiianimes.data.repository.DesktopDownloadRepository$special$$inlined$map$1$2", v = 2)
+        public static final class AnonymousClass1 extends ContinuationImpl {
+            Object L$0;
+            /* synthetic */ Object result;
+            int label;
+            Object L$1;
+            Object L$2;
+            Object L$3;
+            private Object L$4;
+            private int I$0;
+
+            public AnonymousClass1(Continuation $completion) {
+                super($completion);
+            }
+
+            public final Object invokeSuspend(Object $result) {
+                this.result = $result;
+                this.label |= Integer.MIN_VALUE;
+                return AnonymousClass2.this.emit(null, (Continuation) this);
+            }
+        }
+
+        public AnonymousClass2(FlowCollector $receiver) {
+            this.$this_unsafeFlow = $receiver;
+        }
+
+        /* JADX WARN: Code duplicated, block: B:19:0x0093  */
+        /* JADX WARN: Code duplicated, block: B:7:0x0024  */
+        public final Object emit(Object value, Continuation $completion) {
+            AnonymousClass1 anonymousClass1;
+            int id;
+            if ($completion instanceof AnonymousClass1) {
+                AnonymousClass1 anonymousClass2 = (AnonymousClass1) $completion;
+                anonymousClass1 = anonymousClass2;
+                if ((anonymousClass2.label & Integer.MIN_VALUE) != 0) {
+                    anonymousClass1.label -= Integer.MIN_VALUE;
+                } else {
+                    anonymousClass1 = new AnonymousClass1($completion);
+                }
+            } else {
+                anonymousClass1 = new AnonymousClass1($completion);
+            }
+            Object $result = anonymousClass1.result;
+            Object coroutine_suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+            switch (anonymousClass1.label) {
+                case 0:
+                    ResultKt.throwOnFailure($result);
+                    FlowCollector $this$map_u24lambda_u240 = this.$this_unsafeFlow;
+                    AnonymousClass1 anonymousClass3 = anonymousClass1;
+                    SessionState state = (SessionState) value;
+                    SessionState.LoggedIn loggedIn = state instanceof SessionState.LoggedIn ? (SessionState.LoggedIn) state : null;
+                    if (loggedIn != null) {
+                        User user = loggedIn.getUser();
+                        if (user != null) {
+                            id = user.getId();
+                        } else {
+                            id = 0;
+                        }
+                    } else {
+                        id = 0;
+                    }
+                    Integer numBoxInt = Boxing.boxInt(id);
+                    AnonymousClass1 anonymousClass4 = anonymousClass1;
+                    anonymousClass4.L$0 = SpillingKt.nullOutSpilledVariable(value);
+                    anonymousClass1.L$1 = SpillingKt.nullOutSpilledVariable(anonymousClass3);
+                    anonymousClass1.L$2 = SpillingKt.nullOutSpilledVariable(value);
+                    anonymousClass1.L$3 = SpillingKt.nullOutSpilledVariable($this$map_u24lambda_u240);
+                    anonymousClass1.label = 1;
+                    if ($this$map_u24lambda_u240.emit(numBoxInt, anonymousClass4) == coroutine_suspended) {
+                        return coroutine_suspended;
+                    }
+                    break;
+                case 1:
+                    Object obj = anonymousClass1.L$2;
+                    Object obj2 = anonymousClass1.L$0;
+                    ResultKt.throwOnFailure($result);
+                    break;
+                default:
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            return Unit.INSTANCE;
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:7:0x0024  */
+    public final Object collect(FlowCollector collector, Continuation $completion) {
+        AnonymousClass1 anonymousClass1;
+        if ($completion instanceof AnonymousClass1) {
+            AnonymousClass1 anonymousClass2 = (AnonymousClass1) $completion;
+            anonymousClass1 = anonymousClass2;
+            if ((anonymousClass2.label & Integer.MIN_VALUE) != 0) {
+                anonymousClass1.label -= Integer.MIN_VALUE;
+            } else {
+                anonymousClass1 = new AnonymousClass1($completion);
+            }
+        } else {
+            anonymousClass1 = new AnonymousClass1($completion);
+        }
+        Object $result = anonymousClass1.result;
+        Object coroutine_suspended = IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        switch (anonymousClass1.label) {
+            case 0:
+                ResultKt.throwOnFailure($result);
+                Flow flow = this.$this_unsafeTransform$inlined;
+                AnonymousClass2 anonymousClass3 = new AnonymousClass2(collector);
+                AnonymousClass1 anonymousClass4 = anonymousClass1;
+                anonymousClass4.L$0 = SpillingKt.nullOutSpilledVariable(collector);
+                anonymousClass1.L$1 = SpillingKt.nullOutSpilledVariable(anonymousClass1);
+                anonymousClass1.L$2 = SpillingKt.nullOutSpilledVariable(collector);
+                anonymousClass1.label = 1;
+                if (flow.collect(anonymousClass3, anonymousClass4) == coroutine_suspended) {
+                    return coroutine_suspended;
+                }
+                break;
+            case 1:
+                ResultKt.throwOnFailure($result);
+                break;
+            default:
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        return Unit.INSTANCE;
+    }
+
+    public DesktopDownloadRepository$special$$inlined$map$1(Flow flow) {
+        this.$this_unsafeTransform$inlined = flow;
+    }
+}

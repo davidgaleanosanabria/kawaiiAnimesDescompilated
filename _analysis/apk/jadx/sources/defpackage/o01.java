@@ -1,0 +1,26 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-24dc0fd0101331642c866da720077f15808490b0e26c437b64a19659683d9592 */
+/* JADX INFO: loaded from: classes.dex */
+public final class o01 implements ou8 {
+    public final xf5 D;
+
+    public /* synthetic */ o01(xf5 xf5Var) {
+        this.D = xf5Var;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj instanceof o01) {
+            return this.D.equals(((o01) obj).D);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.D.hashCode();
+    }
+
+    public final String toString() {
+        return "BaseRequestDelegate(job=" + this.D + ")";
+    }
+}

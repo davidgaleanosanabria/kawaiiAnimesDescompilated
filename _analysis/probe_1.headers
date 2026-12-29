@@ -1,0 +1,67 @@
+HTTP/1.1 302 Found
+Date: Tue, 29 Dec 2026 04:24:01 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: https://loritrainingstate.com/e/ordwhdcx8jh
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=n2LoLgx1FJeMUUcG%2FIGv1fYarpirpKor7%2BWFSQ7UouJ910jWOK5vl69KchqB1Cx%2BLyIEW2c2kME9XeUHq6o3%2FfP4pY4Jp4dhOWkMhj7SIcVdc2C96rG6f57S2ph2PHofbTd5poE%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a7160860dae5788d-GRU
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 302 Found
+Date: Tue, 29 Dec 2026 04:24:02 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: https://juliaeachsomeone.com/e/ordwhdcx8jh
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TzmTZy8HRnsoXsEJqI8YSZwDVyqTNZ%2ByBhfza9oKCXSOtk2cQsgrfG6Fk5gdxiNuLXX2LbglphPySfFnkqofokG99c19rXyiIx%2FFyJFPbSwe4N54LuhU5mjNSfa37zCIvuGuMYJh16w%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a7160865885ce870-GRU
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 302 Found
+Date: Tue, 29 Dec 2026 04:24:03 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: https://allisonargueworker.com/e/ordwhdcx8jh
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kBtN4SZeVoFLB3AW9IWM%2F3GRBhrxC0ZiRVsDQWBXG5DcX9ncHJmVib1gIVx%2Fin8FGpUyRjozcvnb1IORB1yWdDiI2mAfYCOebOyMRU8oAYd0K%2BhHJ20Zk1%2BjjUr3vuRt%2B4Zb%2FOnXGw%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a716086d2a59f24e-GRU
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 302 Moved Temporarily
+Server: ddos-guard
+Connection: keep-alive
+Keep-Alive: timeout=60
+Set-Cookie: __ddg8_=1MTRkp5sVzlSlqwN; Domain=.allisonargueworker.com; Path=/; Expires=Tue, 29-Dec-2026 04:44:08 GMT
+Set-Cookie: __ddg10_=1798518248; Domain=.allisonargueworker.com; Path=/; Expires=Tue, 29-Dec-2026 04:44:08 GMT
+Set-Cookie: __ddg9_=177.11.255.162; Domain=.allisonargueworker.com; Path=/; Expires=Tue, 29-Dec-2026 04:44:08 GMT
+Strict-Transport-Security: max-age=2628000
+Content-Security-Policy: upgrade-insecure-requests;
+Set-Cookie: __ddg1_=7t9AFwrMIxiv0itEp0xs; Domain=.allisonargueworker.com; HttpOnly; Path=/; Expires=Wed, 29-Dec-2027 04:24:08 GMT
+Date: Tue, 29 Dec 2026 04:24:08 GMT
+Content-Type: text/html
+Content-Length: 142
+Location: https://voe.sx/e/ordwhdcx8jh
+
+HTTP/1.1 404 Not Found
+Server: ddos-guard
+Connection: keep-alive
+Keep-Alive: timeout=60
+Set-Cookie: __ddg8_=iGeHiOPelCorJ008; Domain=.voe.sx; Path=/; Expires=Tue, 29-Dec-2026 04:44:09 GMT
+Set-Cookie: __ddg10_=1798518249; Domain=.voe.sx; Path=/; Expires=Tue, 29-Dec-2026 04:44:09 GMT
+Set-Cookie: __ddg9_=177.11.255.162; Domain=.voe.sx; Path=/; Expires=Tue, 29-Dec-2026 04:44:09 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Security-Policy: upgrade-insecure-requests;
+Set-Cookie: __ddg1_=mzLORPnLPAM2IIoXBNRb; Domain=.voe.sx; HttpOnly; Path=/; Expires=Wed, 29-Dec-2027 04:24:09 GMT
+Content-Type: text/html; charset=utf-8
+Vary: Accept-Encoding
+Cache-Control: no-cache, private
+date: Tue, 29 Dec 2026 04:24:09 GMT
+Transfer-Encoding: chunked
+
